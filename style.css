@@ -1,0 +1,361 @@
+/* Shared styles for the login, registration, and dashboard pages. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #243247;
+    background: #f3f6fb;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    color: #1769aa;
+}
+
+a:hover {
+    color: #0e4d80;
+}
+
+/* Center the login and registration forms on the page. */
+.login-page {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background-color: #e7f4ff;
+    background-image: url("login-background.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid #dce4ef;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(36, 50, 71, 0.08);
+}
+
+.login-card h1 {
+    margin: 0 0 20px;
+    color: #173b63;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #1769aa;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+}
+
+.login-card label {
+    display: block;
+    margin: 16px 0 6px;
+    font-weight: bold;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #bdc9d8;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.login-card input:focus {
+    border-color: #1769aa;
+    outline: 2px solid rgba(23, 105, 170, 0.18);
+}
+
+.button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px;
+    color: #ffffff;
+    background: #1769aa;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #0e4d80;
+}
+
+.forgot-password {
+    margin: 10px 0 0;
+    text-align: right;
+}
+
+.switch-link {
+    margin: 20px 0 0;
+    text-align: center;
+}
+
+/* Style the dashboard navigation and its content sections. */
+.dashboard-page > header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 6%;
+    color: #ffffff;
+    background: #173b63;
+}
+
+.dashboard-page > header h2 {
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.dashboard-page nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.dashboard-page nav label,
+.dashboard-page nav a {
+    padding: 8px 12px;
+    color: #ffffff;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.dashboard-page nav label:hover,
+.dashboard-page nav a:hover {
+    background: #285982;
+}
+
+.page-choice {
+    display: none;
+}
+
+.employee-view-choice {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.employee-state-choice {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.dashboard-page main {
+    width: calc(100% - 32px);
+    max-width: 1000px;
+    margin: 32px auto;
+}
+
+.dashboard-page main section {
+    display: none;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #dce4ef;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(36, 50, 71, 0.05);
+}
+#home-tab:checked ~ main #home-page,
+#dashboard-tab:checked ~ main #dashboard-page,
+#profile-tab:checked ~ main #profile-page,
+#attendance-tab:checked ~ main #attendance-page,
+#leave-tab:checked ~ main #leave-page {
+    display: block;
+} 
+
+.employee-table-wrap {
+    overflow-x: auto;
+}
+
+.employee-table {
+    width: 100%;
+    min-width: 760px;
+    margin-top: 16px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.employee-table caption {
+    padding: 8px 0;
+    color: #173b63;
+    font-weight: bold;
+    text-align: left;
+}
+
+.employee-table th,
+.employee-table td {
+    padding: 12px;
+    border-bottom: 1px solid #dce4ef;
+    vertical-align: top;
+}
+
+.employee-table th {
+    color: #173b63;
+    background: #eef4fa;
+}
+
+.employee-directory-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0;
+}
+
+.employee-directory-actions .add-employee-button {
+    display: none;
+}
+
+.employee-directory-actions #add-employee-slot-1 {
+    display: inline-block;
+}
+
+
+.add-employee-button,
+.delete-employee-button,
+.restore-employee-actions label {
+    display: inline-block;
+    padding: 7px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.add-employee-button {
+    color: #ffffff;
+    background: #287a56;
+}
+
+.add-employee-button:hover {
+    background: #1d5e41;
+}
+
+.view-details-button,
+.back-to-directory-button {
+    display: inline-block;
+    padding: 8px 12px;
+    color: #ffffff;
+    background: #1769aa;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.view-details-button:hover,
+.back-to-directory-button:hover {
+    background: #0e4d80;
+}
+
+.delete-employee-button {
+    margin: 4px 0 0 4px;
+    color: #ffffff;
+    background: #b33a3a;
+}
+
+.delete-employee-button:hover {
+    background: #8e2929;
+}
+
+.employee-table td[contenteditable="true"]:focus,
+.employee-profile-card [contenteditable="true"]:focus {
+    background: #fffbe8;
+    outline: 2px solid #e0ad36;
+    outline-offset: 1px;
+}
+
+.employee-profile-card {
+    display: none;
+    margin-top: 20px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #dce4ef;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(36, 50, 71, 0.08);
+}
+
+.employee-views > #employee-directory-view {
+    display: none;
+}
+
+.new-employee-row {
+    display: none;
+}
+
+#employee-directory-choice:checked ~ .employee-views #employee-directory-view,
+#employee-alex-choice:checked ~ .employee-views #employee-alex-view,
+#employee-jamie-choice:checked ~ .employee-views #employee-jamie-view,
+#employee-riley-choice:checked ~ .employee-views #employee-riley-view,
+#employee-taylor-choice:checked ~ .employee-views #employee-taylor-view,
+#employee-new-1-choice:checked ~ .employee-views #employee-new-1-view,
+#employee-new-2-choice:checked ~ .employee-views #employee-new-2-view,
+#employee-new-3-choice:checked ~ .employee-views #employee-new-3-view,
+#employee-new-4-choice:checked ~ .employee-views #employee-new-4-view,
+#employee-new-5-choice:checked ~ .employee-views #employee-new-5-view {
+    display: block;
+}
+
+
+.restore-employee-actions label {
+    display: none;
+    margin: 4px;
+    color: #173b63;
+    background: #eef4fa;
+}
+
+.restore-employee-actions {
+    display: none;
+    margin: 16px 0 0;
+}
+
+
+
+.employee-profile-card h2 {
+    margin: 20px 0 4px;
+    color: #173b63;
+}
+
+.employee-profile-card > p {
+    margin-top: 0;
+}
+
+.employee-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0 0;
+}
+
+.employee-detail-grid > div {
+    padding: 12px;
+    background: #f3f6fb;
+    border-radius: 6px;
+}
+.employee-detail-grid dd {
+    margin: 2px;
+}
+

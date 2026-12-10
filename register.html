@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Create an account - Employee Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="login-page">
+        <section class="login-card">
+
+            <h1>Create an account</h1>
+            <form action="Employedashboard.html" method="get">
+                <label for="employee-name">Full name</label>
+                <input id="employee-name" type="text" placeholder="For example, Alex Morgan" required>
+
+                <label for="employee-id">Employee ID</label>
+                <input id="employee-id" type="text" placeholder="For example, 2048" required>
+
+                <label for="password">Password</label>
+                <input id="password" type="password" placeholder="At least 8 characters"
+                       minlength="8" required>
+
+                <button class="button" type="submit">Register</button>
+            </form>
+
+            <p class="switch-link">Already have an account? <a href="login.html">Sign in</a></p>
+            </section>
+    </main>
+</body>
+</html>

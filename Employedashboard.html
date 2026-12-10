@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+    <input class="page-choice" type="radio" name="page" id="home-tab" checked>
+    <input class="page-choice" type="radio" name="page" id="dashboard-tab">
+    <input class="page-choice" type="radio" name="page" id="profile-tab">
+    <input class="page-choice" type="radio" name="page" id="attendance-tab">
+    <input class="page-choice" type="radio" name="page" id="leave-tab">
+    <header>
+        <h2>Employee Portal</h2>
+        <nav>
+            <label for="home-tab">Home</label>
+            <label for="dashboard-tab">Dashboard</label>
+            <label for="profile-tab">Profile</label>
+            <label for="attendance-tab">Attendance</label>
+            <label for="leave-tab">Leave</label>
+            <a href="login.html">Sign out</a>
+        </nav>
+    </header>
+    <main>
+        <section id="home-page">
+            <h1>Welcome, Alex!</h1>
+            <p>This is your employee home page.</p>
+        </section>
+        <section id="dashboard-page">
+            <h1>Dashboard</h1>
+            <input class="employee-view-choice" type="radio" name="employee-view"
+                   id="employee-directory-choice" checked>
+            <input class="employee-view-choice" type="radio" name="employee-view"
+                   id="employee-alex-choice">
+            <input class="employee-view-choice" type="radio" name="employee-view"
+                   id="employee-jamie-choice">
+            <input class="employee-view-choice" type="radio" name="employee-view"
+                   id="employee-riley-choice">
+            <input class="employee-view-choice" type="radio" name="employee-view"
+                   id="employee-taylor-choice">
+            <input class="employee-view-choice" type="radio" name="employee-view"
+                   id="employee-new-1-choice">
+            <input class="employee-view-choice" type="radio" name="employee-view"
+                   id="employee-new-2-choice">
+            <input class="employee-view-choice" type="radio" name="employee-view"
+                   id="employee-new-3-choice">
+            <input class="employee-view-choice" type="radio" name="employee-view"
+                   id="employee-new-4-choice">
+            <input class="employee-view-choice" type="radio" name="employee-view"
+                   id="employee-new-5-choice">
+            <input class="employee-state-choice" type="checkbox" id="delete-alex-choice">
+            <input class="employee-state-choice" type="checkbox" id="delete-jamie-choice">
+            <input class="employee-state-choice" type="checkbox" id="delete-riley-choice">
+            <input class="employee-state-choice" type="checkbox" id="delete-taylor-choice">
+            <input class="employee-state-choice" type="checkbox" id="show-new-employee-1">
+            <input class="employee-state-choice" type="checkbox" id="show-new-employee-2">
+            <input class="employee-state-choice" type="checkbox" id="show-new-employee-3">
+            <input class="employee-state-choice" type="checkbox" id="show-new-employee-4">
+            <input class="employee-state-choice" type="checkbox" id="show-new-employee-5">
+            <input class="employee-state-choice" type="checkbox" id="delete-new-employee-1-choice">
+            <input class="employee-state-choice" type="checkbox" id="delete-new-employee-2-choice">
+            <input class="employee-state-choice" type="checkbox" id="delete-new-employee-3-choice">
+            <input class="employee-state-choice" type="checkbox" id="delete-new-employee-4-choice">
+            <input class="employee-state-choice" type="checkbox" id="delete-new-employee-5-choice">
+
+            <div class="employee-views">
+                <div id="employee-directory-view">
+                    <h2>Employee directory</h2>
+                    </p>
+                    <div class="employee-directory-actions">
+                        <label class="add-employee-button" id="add-employee-slot-1"
+                               for="show-new-employee-1">Add employee</label>
+                        <label class="add-employee-button" id="add-employee-slot-2"
+                               for="show-new-employee-2">Add employee</label>
+                        <label class="add-employee-button" id="add-employee-slot-3"
+                               for="show-new-employee-3">Add employee</label>
+                        <label class="add-employee-button" id="add-employee-slot-4"
+                               for="show-new-employee-4">Add employee</label>
+                        <label class="add-employee-button" id="add-employee-slot-5"
+                               for="show-new-employee-5">Add employee</label>
+                    </div>
+                    <div class="employee-table-wrap">
+                        <table class="employee-table">
+                            <caption>Employee directory</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Employee ID</th>
+                                    <th scope="col">Name</th>
+                                    <th scope="col">Department</th>
+                                    <th scope="col">Job title</th>
+                                    <th scope="col">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr id="employee-row-alex">
+                                    <td contenteditable="true">EMP-2048</td>
+                                    <td contenteditable="true">Alex</td>
+                                    <td contenteditable="true">Customer Support</td>
+                                    <td contenteditable="true">Support Specialist</td>
+                                    <td>
+                                        <label class="view-details-button"
+                                               for="employee-alex-choice">View details</label>
+                                        <label class="delete-employee-button"
+                                               for="delete-alex-choice">Delete</label>
+                                    </td>
+                                </tr>
+                                <tr id="employee-row-jamie">
+                                    <td contenteditable="true">EMP-2049</td>
+                                    <td contenteditable="true">Jamie Lee</td>
+                                    <td contenteditable="true">Information Technology</td>
+                                    <td contenteditable="true">Fresher</td>
+                                    <td>
+                                        <label class="view-details-button"
+                                               for="employee-jamie-choice">View details</label>
+                                        <label class="delete-employee-button"
+                                               for="delete-jamie-choice">Delete</label>
+                                    </td>
+                                </tr>
+                                <tr id="employee-row-riley">
+                                    <td contenteditable="true">EMP-2050</td>
+                                    <td contenteditable="true">Riley Patel</td>
+                                    <td contenteditable="true">Information Technology</td>
+                                    <td contenteditable="true">Marketing Specialist</td>
+                                    <td>
+                                        <label class="view-details-button"
+                                               for="employee-riley-choice">View details</label>
+                                        <label class="delete-employee-button"
+                                               for="delete-riley-choice">Delete</label>
+                                    </td>
+                                </tr>
+                                <tr id="employee-row-taylor">
+                                    <td contenteditable="true">EMP-2051</td>
+                                    <td contenteditable="true">Taylor Kim</td>
+                                    <td contenteditable="true">Finance</td>
+                                    <td contenteditable="true">Accounts Assistant</td>
+                                    <td>
+                                        <label class="view-details-button"
+                                               for="employee-taylor-choice">View details</label>
+                                        <label class="delete-employee-button"
+                                               for="delete-taylor-choice">Delete</label>
+                                    </td>
+                                </tr>
+                                <tr class="new-employee-row" id="employee-row-new-1">
+                                    <td contenteditable="true">New ID</td>
+                                    <td contenteditable="true">New employee</td>
+                                    <td contenteditable="true">Department</td>
+                                    <td contenteditable="true">Job title</td>
+                                    <td>
+                                        <label class="view-details-button"
+                                               for="employee-new-1-choice">View details</label>
+                                        <label class="delete-employee-button"
+                                               for="delete-new-employee-1-choice">Delete</label>
+                                    </td>
+                                </tr>
+                                <tr class="new-employee-row" id="employee-row-new-2">
+                                    <td contenteditable="true">New ID</td>
+                                    <td contenteditable="true">New employee</td>
+                                    <td contenteditable="true">Department</td>
+                                    <td contenteditable="true">Job title</td>
+                                    <td>
+                                        <label class="view-details-button"
+                                               for="employee-new-2-choice">View details</label>
+                                        <label class="delete-employee-button"
+                                               for="delete-new-employee-2-choice">Delete</label>
+                                    </td>
+                                </tr>
+                                <tr class="new-employee-row" id="employee-row-new-3">
+                                    <td contenteditable="true">New ID</td>
+                                    <td contenteditable="true">New employee</td>
+                                    <td contenteditable="true">Department</td>
+                                    <td contenteditable="true">Job title</td>
+                                    <td>
+                                        <label class="view-details-button"
+                                               for="employee-new-3-choice">View details</label>
+                                        <label class="delete-employee-button"
+                                               for="delete-new-employee-3-choice">Delete</label>
+                                    </td>
+                                </tr>
+                                <tr class="new-employee-row" id="employee-row-new-4">
+                                    <td contenteditable="true">New ID</td>
+                                    <td contenteditable="true">New employee</td>
+                                    <td contenteditable="true">Department</td>
+                                    <td contenteditable="true">Job title</td>
+                                    <td>
+                                        <label class="view-details-button"
+                                               for="employee-new-4-choice">View details</label>
+                                        <label class="delete-employee-button"
+                                               for="delete-new-employee-4-choice">Delete</label>
+                                    </td>
+                                </tr>
+                                <tr class="new-employee-row" id="employee-row-new-5">
+                                    <td contenteditable="true">New ID</td>
+                                    <td contenteditable="true">New employee</td>
+                                    <td contenteditable="true">Department</td>
+                                    <td contenteditable="true">Job title</td>
+                                    <td>
+                                        <label class="view-details-button"
+                                               for="employee-new-5-choice">View details</label>
+                                        <label class="delete-employee-button"
+                                               for="delete-new-employee-5-choice">Delete</label>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="restore-employee-actions">
+                        Deleted rows:
+                        <label id="restore-alex" for="delete-alex-choice">Restore Alex</label>
+                        <label id="restore-jamie" for="delete-jamie-choice">Restore Jamie</label>
+                        <label id="restore-riley" for="delete-riley-choice">Restore Riley</label>
+                        <label id="restore-taylor" for="delete-taylor-choice">Restore Taylor</label>
+                        <label id="restore-new-1" for="delete-new-employee-1-choice">
+                            Restore slot 1
+                        </label>
+                        <label id="restore-new-2" for="delete-new-employee-2-choice">
+                            Restore slot 2
+                        </label>
+                        <label id="restore-new-3" for="delete-new-employee-3-choice">
+                            Restore slot 3
+                        </label>
+                        <label id="restore-new-4" for="delete-new-employee-4-choice">
+                            Restore slot 4
+                        </label>
+                        <label id="restore-new-5" for="delete-new-employee-5-choice">
+                            Restore slot 5
+                        </label>
+                    </p>
+                </div>
+
+                <div class="employee-profile-card" id="employee-alex-view">
+                    <label class="back-to-directory-button"
+                           for="employee-directory-choice">Back to employee directory</label>
+                    <h2 contenteditable="true">Alex Morgan</h2>
+                    <p>Employee ID: <span contenteditable="true">EMP-2048</span></p>
+                    <dl class="employee-detail-grid" contenteditable="true">
+                        <div><dt><b>Department</b></dt><dd>Customer Support</dd></div>
+                        <div><dt><b>Job title</b></dt><dd>Support Specialist</dd></div>
+                        <div><dt><b>Work email</b></dt><dd>alex.support@gmail.com</dd></div>
+                        <div><dt><b>Office</b></dt><dd>Building A, Floor 2</dd></div>
+                        <div><dt><b>Manager</b></dt><dd>Jordan Smith</dd></div>
+                        <div><dt><b>Start date</b></dt><dd>March 12, 2022</dd></div>
+                    </dl>
+                </div>
+
+                <div class="employee-profile-card" id="employee-jamie-view">
+                    <label class="back-to-directory-button"
+                           for="employee-directory-choice">Back to employee directory</label>
+                    <h2 contenteditable="true">Jamie Lee</h2>
+                    <p>Employee ID: <span contenteditable="true">EMP-2049</span></p>
+                    <dl class="employee-detail-grid" contenteditable="true">
+                        <div><dt><b>Department</b></dt><dd>Information Technology</dd></div>
+                        <div><dt><b>Job title</b></dt><dd>Fresher</dd></div>
+                        <div><dt><b>Work email</b></dt><dd>jamie.lee@example.com</dd></div>
+                        <div><dt><b>Office</b></dt><dd>Building B, Floor 1</dd></div>
+                        <div><dt><b>Manager</b></dt><dd>Casey Brown</dd></div>
+                        <div><dt><b>Start date</b></dt><dd>July 8, 2021</dd></div>
+                    </dl>
+                </div>
+
+                <div class="employee-profile-card" id="employee-riley-view">
+                    <label class="back-to-directory-button"
+                           for="employee-directory-choice">Back to employee directory</label>
+                    <h2 contenteditable="true">Riley Patel</h2>
+                    <p>Employee ID: <span contenteditable="true">EMP-2050</span></p>
+                    <dl class="employee-detail-grid" contenteditable="true">
+                        <div><dt><b>Department</b></dt><dd>Information Technology</dd></div>
+                        <div><dt><b>Job title</b></dt><dd>Marketing Specialist</dd></div>
+                        <div><dt><b>Work email</b></dt><dd>riley.patel@example.com</dd></div>
+                        <div><dt><b>Office</b></dt><dd>Building A, Floor 3</dd></div>
+                        <div><dt><b>Manager</b></dt><dd>Morgan Davis</dd></div>
+                        <div><dt><b>Start date</b></dt><dd>January 17, 2023</dd></div>
+                    </dl>
+                </div>
+
+                <div class="employee-profile-card" id="employee-taylor-view">
+                    <label class="back-to-directory-button"
+                           for="employee-directory-choice">Back to employee directory</label>
+                    <h2 contenteditable="true">Taylor Kim</h2>
+                    <p>Employee ID: <span contenteditable="true">EMP-2051</span></p>
+                    <dl class="employee-detail-grid" contenteditable="true">
+                        <div><dt><b>Department</b></dt><dd>Finance</dd></div>
+                        <div><dt>Job title</dt><dd>Accounts Assistant</dd></div>
+                        <div><dt>Work email</dt><dd>taylor.kim@example.com</dd></div>
+                        <div><dt>Office</dt><dd>Building C, Floor 2</dd></div>
+                        <div><dt>Manager</dt><dd>Jamie Wilson</dd></div>
+                        <div><dt>Start date</dt><dd>October 2, 2020</dd></div>
+                    </dl>
+                </div>
+
+                <div class="employee-profile-card" id="employee-new-1-view">
+                    <label class="back-to-directory-button"
+                           for="employee-directory-choice">Back to employee directory</label>
+                    <h2 contenteditable="true">New employee</h2>
+                    <p>Employee ID: <span contenteditable="true">Enter an ID</span></p>
+                    <dl class="employee-detail-grid" contenteditable="true">
+                        <div><dt>Department</dt><dd>Enter a department</dd></div>
+                        <div><dt>Job title</dt><dd>Enter a job title</dd></div>
+                        <div><dt>Work email</dt><dd>Enter an email</dd></div>
+                        <div><dt>Office</dt><dd>Enter an office</dd></div>
+                        <div><dt>Manager</dt><dd>Enter a manager</dd></div>
+                        <div><dt>Start date</dt><dd>Enter a start date</dd></div>
+                    </dl>
+                </div>
+
+                <div class="employee-profile-card" id="employee-new-2-view">
+                    <label class="back-to-directory-button"
+                           for="employee-directory-choice">Back to employee directory</label>
+                    <h2 contenteditable="true">New employee</h2>
+                    <p>Employee ID: <span contenteditable="true">Enter an ID</span></p>
+                    <dl class="employee-detail-grid" contenteditable="true">
+                        <div><dt>Department</dt><dd>Enter a department</dd></div>
+                        <div><dt>Job title</dt><dd>Enter a job title</dd></div>
+                        <div><dt>Work email</dt><dd>Enter an email</dd></div>
+                        <div><dt>Office</dt><dd>Enter an office</dd></div>
+                        <div><dt>Manager</dt><dd>Enter a manager</dd></div>
+                        <div><dt>Start date</dt><dd>Enter a start date</dd></div>
+                    </dl>
+                </div>
+
+                <div class="employee-profile-card" id="employee-new-3-view">
+                    <label class="back-to-directory-button"
+                           for="employee-directory-choice">Back to employee directory</label>
+                    <h2 contenteditable="true">New employee</h2>
+                    <p>Employee ID: <span contenteditable="true">Enter an ID</span></p>
+                    <dl class="employee-detail-grid" contenteditable="true">
+                        <div><dt>Department</dt><dd>Enter a department</dd></div>
+                        <div><dt>Job title</dt><dd>Enter a job title</dd></div>
+                        <div><dt>Work email</dt><dd>Enter an email</dd></div>
+                        <div><dt>Office</dt><dd>Enter an office</dd></div>
+                        <div><dt>Manager</dt><dd>Enter a manager</dd></div>
+                        <div><dt>Start date</dt><dd>Enter a start date</dd></div>
+                    </dl>
+                </div>
+
+                <div class="employee-profile-card" id="employee-new-4-view">
+                    <label class="back-to-directory-button"
+                           for="employee-directory-choice">Back to employee directory</label>
+                    <h2 contenteditable="true">New employee</h2>
+                    <p>Employee ID: <span contenteditable="true">Enter an ID</span></p>
+                    <dl class="employee-detail-grid" contenteditable="true">
+                        <div><dt>Department</dt><dd>Enter a department</dd></div>
+                        <div><dt>Job title</dt><dd>Enter a job title</dd></div>
+                        <div><dt>Work email</dt><dd>Enter an email</dd></div>
+                        <div><dt>Office</dt><dd>Enter an office</dd></div>
+                        <div><dt>Manager</dt><dd>Enter a manager</dd></div>
+                        <div><dt>Start date</dt><dd>Enter a start date</dd></div>
+                    </dl>
+                </div>
+
+                <div class="employee-profile-card" id="employee-new-5-view">
+                    <label class="back-to-directory-button"
+                           for="employee-directory-choice">Back to employee directory</label>
+                    <h2 contenteditable="true">New employee</h2>
+                    <p>Employee ID: <span contenteditable="true">Enter an ID</span></p>
+                    <dl class="employee-detail-grid" contenteditable="true">
+                        <div><dt>Department</dt><dd>Enter a department</dd></div>
+                        <div><dt>Job title</dt><dd>Enter a job title</dd></div>
+                        <div><dt>Work email</dt><dd>Enter an email</dd></div>
+                        <div><dt>Office</dt><dd>Enter an office</dd></div>
+                        <div><dt>Manager</dt><dd>Enter a manager</dd></div>
+                        <div><dt>Start date</dt><dd>Enter a start date</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section id="profile-page">
+            <h2>My Profile</h2>
+            <p>Name: Alex Morgan</p>
+            <p>Job title: Manager</p>
+            <p>Email: alex.morgan@example.com</p>
+            <p>Number: 8981234123</p>
+            <p>Experience: 5 years</p>
+        </section>
+
+        <section id="attendance-page">
+            <h2>Attendance</h2>
+            <p>Attendance this month: 20 days</p>
+        </section>
+
+        <section id="leave-page">
+            <h2>Leave</h2>
+            <p>Available leave: 12 days</p>
+        </section>
+    </main>
+</body>
+</html>
